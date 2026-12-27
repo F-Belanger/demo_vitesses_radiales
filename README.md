@@ -4,4 +4,4 @@ Les "blank_notebooks" contiennent les instructions et les blocs de code trou√© √
 
 
 Quick demo (in French) for learning the bases of radial velocity exoplanet detection. No background is required; you can clone this repo and test it right away! :)
-The "blank_notebooks" folder contains the files with instructions and code blocks left for the user to fill. The "filled_notebooks" serve as an answer key to check your answer.
+The "blank_notebooks" folder contains the files with instructions and code blocks left for the user to fill. The "filled_notebooks" serve as an answer key.
